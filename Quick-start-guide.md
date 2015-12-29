@@ -1,0 +1,1 @@
+In order to create your first widget you can use [appsngen-web-widget-generator](https://www.npmjs.com/package/generator-appsngen-web-widget)
