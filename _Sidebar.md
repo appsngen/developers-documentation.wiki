@@ -6,4 +6,4 @@
 
 **Datasource registration**
 
-**Consuming data from datasources **
+**Consuming data from datasources**
