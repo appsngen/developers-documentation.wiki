@@ -6,3 +6,6 @@ Events make it possible for a developer to influence the behavior of the applica
 
 Application developers determine which events the application fires and responds to. The AppsNgen platform standardizes a 
 number of commonly used events so that all applications can exchange the essential information in a consistent form. In addition to that, developers are free to define their own events, both incoming and outgoing.
+
+The figure below represents events mechanism on the AppsNgen platform:
+![events](https://github.com/appsngen/developers-documentation/blob/master/images/Events-and-BusinessContext.png?raw=true).
