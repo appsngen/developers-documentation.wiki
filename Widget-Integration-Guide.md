@@ -1,0 +1,1 @@
+This page contains all necessary information regarding widgets integration
