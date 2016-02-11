@@ -37,9 +37,9 @@ In order to integrate widget to the sample web site:
 
 7. Copy integration script from AppsNgen portal and paste below the comment:
 
-    `<!-- paste integration script below this comment -->
-     
-     <div id='urn:app:tr:currency-matrix'></div>`
+    `<!-- paste integration script below this comment -->`
+
+    `<div id='urn:app:tr:currency-matrix'></div>`
 
     `<script type="text/javascript">`
 
