@@ -6,7 +6,7 @@ This guide gives an example of widget integration to a web site. In order to per
 
 1. Download integration example to some folder
 
-2. Launch terminal/console and go to the folder with example
+2. Launch terminal/console and go to the folder with example (package.json should be in the root of this folder)
 
 3. Install package dependencies via command:
 
