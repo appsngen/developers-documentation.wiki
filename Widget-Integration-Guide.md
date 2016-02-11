@@ -2,7 +2,7 @@ This guide gives an example of widget integration to a web site. In order to per
 
 **Prerequisite:** Example requires nodejs installed. Please go to [https://nodejs.org/en/download/](https://nodejs.org/en/download/) and install the latest version. 
 
-**Run sample server:**
+**Run sample web site:**
 
 1. Download integration example to some folder
 
