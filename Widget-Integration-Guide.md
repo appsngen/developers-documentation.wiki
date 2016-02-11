@@ -1,10 +1,10 @@
-This guide gives an example of widget integration to a web site. In order to perform sample integration please download example package from here <link>.
+This guide gives an example of widget integration to a web site. In order to perform sample integration please download example package from [our repository](https://github.com/appsngen/developers-documentation/tree/master/examples/integration).
 
 **Prerequisite:** Example requires nodejs installed. Please go to [https://nodejs.org/en/download/](https://nodejs.org/en/download/) and install the latest version. 
 
 **Run sample server:**
 
-1. Unpack example to some folder
+1. Download integration example to some folder
 
 2. Launch terminal/console and go to the folder with example
 
@@ -32,6 +32,8 @@ This guide gives an example of widget integration to a web site. In order to per
 4. Set expiration date for the integration script. 
 
 5. Click export button. Integration script source should appear.
+
+![integration](https://raw.githubusercontent.com/appsngen/developers-documentation/master/images/Integration-on-portal.png)
 
 6. Go to example web site folder, in **content** folder you will find **index.html** file. Open it in your favorite text editor.
 
