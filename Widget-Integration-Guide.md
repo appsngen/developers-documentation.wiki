@@ -33,25 +33,13 @@ This guide gives an example of widget integration to a web site. In order to per
 
 5. Click export button. Integration script source should appear.
 
-![integration](https://raw.githubusercontent.com/appsngen/developers-documentation/master/images/Integration-on-portal.png)
+    ![integration](https://raw.githubusercontent.com/appsngen/developers-documentation/master/images/Integration-on-portal.png)
 
 6. Go to example web site folder, in **content** folder you will find **index.html** file. Open it in your favorite text editor.
 
 7. Copy integration script from AppsNgen portal and paste below the comment:
 
-    `<!-- paste integration script below this comment -->`
-
-    `<div id='urn:app:tr:currency-matrix'></div>`
-
-    `<script type="text/javascript">`
-
-    `    (function () {`
-
-    `        var createApplication = function() {`
-
-    `    .........`
-
-    `</script>`
+    ![integraton](https://raw.githubusercontent.com/appsngen/developers-documentation/master/images/Integration-on-web-site.png)
 
 8. Save **index.html** file and refresh the page in browser.
 
