@@ -8,9 +8,13 @@ In order to run sample server:
 
 2. Launch terminal/console and go to the folder with example
 
-3. Install package dependencies via `> npm install` command:
+3. Install package dependencies via command:
 
-4. Launch server via `> node server` command
+    `> npm install`
+
+4. Launch server via command:
+
+    `> node server`
 
 5. Open your browser and go to **http://localost:8888/**
 
@@ -33,11 +37,17 @@ In order to integrate widget to the sample web site:
 7. Copy integration script from AppsNgen portal and paste below the comment:
 
     `<!-- paste integration script below this comment -->`
+
     `<div id='urn:app:tr:currency-matrix'></div>`
+
     `<script type="text/javascript">`
+
     `    (function () {`
+
     `        var createApplication = function() {`
+
     `    .........`
+
     `</script>`
 
 8. Save **index.html** file and refresh the page in browser.
