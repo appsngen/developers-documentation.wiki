@@ -4,8 +4,11 @@ This guide gives an example of widget integration to a web site. In order to per
 
 In order to run sample server:
 1. Unpack example to some folder
+
 2. Launch terminal/console and go to the folder with example
+
 3. Install package dependencies:
+
 `> npm install`
 4. Launch server:
 `> node server`
