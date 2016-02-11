@@ -2,7 +2,7 @@ This guide gives an example of widget integration to a web site. In order to per
 
 **Prerequisite:** Example requires nodejs installed. Please go to [https://nodejs.org/en/download/](https://nodejs.org/en/download/) and install the latest version. 
 
-In order to run sample server:
+**Run sample server:**
 
 1. Unpack example to some folder
 
@@ -21,7 +21,7 @@ In order to run sample server:
 6. Now you could see sample web site
 
 
-In order to integrate widget to the sample web site:
+**Integrate widget to the sample web site:**
 
 1. Go to AppsNgen portal and preview widget which you want to integrate
 
