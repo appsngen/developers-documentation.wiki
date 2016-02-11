@@ -22,6 +22,7 @@ In order to run sample server:
 
 
 In order to integrate widget to the sample web site:
+
 1. Go to AppsNgen portal and preview widget which you want to integrate
 
 2. Go to **integration** section
