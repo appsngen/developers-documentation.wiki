@@ -26,8 +26,8 @@ There are two options to preview widget:
 * ---`images`
 * ---`js`
 * ---`styles`
-* ---index.html
-* ---application.xml
+* --- index.html
+* --- application.xml
 * README.md
 * LICENSE
 * Gruntfile.js
