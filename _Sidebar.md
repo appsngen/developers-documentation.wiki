@@ -2,7 +2,8 @@
 
 **Widget development**
 
-* [[Quick start guide|Quick-start-guide]] 
+* [[Quick start|Quick-start-guide]] 
+* [[Widget integration|Widget-Integration-Guide]] 
 
 **Datasource registration**
 
