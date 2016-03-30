@@ -16,20 +16,20 @@ There are two options to preview widget:
    * Run `appsngen widget [widget-name] deploy` it will deploy your widget to the AppsNgen cloud
    * Run `appsngen widget [widget-name] preview web`. After that link to the widget preview will be opened in default browser
 
-### Widget structure overview
-* `bower_components`
+### Widget folder structure overview
+* `bower_components`. Externa [bower](http://bower.io/) componetns used by example widget
 * `dist`. Contains widget build result output
-* `documentation`
+* `documentation`. Placeholder for widget documentation
 * `node_modules`
 * `src`. Folder with widget sources
 * ---`fonts`
 * ---`images`
 * ---`js`
 * ---`styles`
-* --- index.html
-* --- application.xml
-* README.md
-* LICENSE
-* Gruntfile.js
-* package.json
-* bower.json
+* --- _index.html_
+* --- _application.xml_
+* _README.md_. Placeholder for widget readme file.
+* _LICENSE_
+* _Gruntfile.js_. File with tasks for [grunt](http://gruntjs.com/)
+* _package.json_. File with [npm](https://www.npmjs.com/) dependencies
+* _bower.json_. File with [bower](http://bower.io/) dependencies
