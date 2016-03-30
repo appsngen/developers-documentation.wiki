@@ -17,3 +17,19 @@ There are two options to preview widget:
    * Run `appsngen widget [widget-name] preview web`. After that link to the widget preview will be opened in default browser
 
 ### Widget structure overview
+* `bower_components`
+* `dist`. Contains widget build result output
+* `documentation`
+* `node_modules`
+* `src`. Folder with widget sources
+* ---`fonts`
+* ---`images`
+* ---`js`
+* ---`styles`
+* ---index.html
+* ---application.xml
+* README.md
+* LICENSE
+* Gruntfile.js
+* package.json
+* bower.json
