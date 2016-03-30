@@ -9,7 +9,7 @@ _Prerequisites_: You should have installed **npm** and **node**(https://nodejs.o
 3. Go to the working folder and run `appsngen widget create [widget-name]`. You should run this command as _administrator_ at Windows or with `sudo `at Mac and Linux. Wait until the command is completed. New folder with widget sources will be created
 
 ### Preview working widget:
-There are two options to preview widget:
+There are two options for widget preview:
 
 1. Preview widget locally. Run `appsngen widget [widget-name] preview`.
 2. Preview widget at AppsNgen website:
