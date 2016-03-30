@@ -4,9 +4,9 @@ In order to create your first widget you can use [appsngen-cli](https://github.c
 
 _Prerequisites_: You should have installed **npm** and **node**(https://nodejs.org). 
  
-1. Run `npm install -g appsngen-cli`(for Mac and Unix add `sudo`)
+1. Run `npm install -g appsngen-cli`(for Mac and Linux add `sudo`)
 2. Login to the _appsngen-cli_ with `appsngen login` command. Enter your AppsNgen credentials
-3. Go to the working folder and run `appsngen widget create [widget-name]`. Where [widget-name] is name for your widget. Wait until the command is completed. New folder with widget sources will be created
+3. Go to the working folder and run `appsngen widget create [widget-name]`. You should run this command as _administrator_ at Windows or with `sudo `at Mac and Linux. Wait until the command is completed. New folder with widget sources will be created
 
 ### Preview working widget:
 There are two options to preview widget:
@@ -15,3 +15,5 @@ There are two options to preview widget:
 2. Preview widget at AppsNgen website:
    * Run `appsngen widget [widget-name] deploy` it will deploy your widget to the AppsNgen cloud
    * Run `appsngen widget [widget-name] preview web`. After that link to the widget preview will be opened in default browser
+
+### Widget structure overview
