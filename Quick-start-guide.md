@@ -11,7 +11,7 @@ _Prerequisites_: You should have installed **npm** and **node**(https://nodejs.o
 ### Preview working widget:
 There are two options for widget preview:
 
-1. Preview widget locally. Run `appsngen widget [widget-name] preview`.
+1. Preview widget locally. Run `appsngen widget preview [widget-name]`.
 2. Preview widget at AppsNgen website:
    * Run `appsngen widget deploy [widget-name]` it will deploy your widget to the AppsNgen cloud
    * Run `appsngen widget preview [widget-name] -w`. After that link to the widget preview will be opened in default browser
