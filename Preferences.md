@@ -1,3 +1,10 @@
+### Global Preferences
+AppsNgen Global Preferences are settings that affect all widgets an organization embeds into its product. In the visual appearance tab you can easily customizing look and feel parameters to follow corporate branding and styling, and making widgets appear natural within the containing site. In the Format tab you can specify formatting preferences like date, time or numbers format. 
+
+The global preferences mechanism allows an organization to set their preferences once, and have those preferences applied to all the widgets that they integrate.
+
+To adjust global preferences, select [Preferences](https://www.appsngen.com/product/preferences/global-visual-settings) from the main menu of the AppsNgen. Changes are depicted in the widget after clicking Apply button and saved after clicking the Save button.
+
 ### Widget preferences
 Each widget may have a set of preferences that are specific to that particular widget. Some attributes contained within the preferences are required, such as title by which widget will be known.
 
