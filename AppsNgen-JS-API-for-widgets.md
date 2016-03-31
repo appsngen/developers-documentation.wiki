@@ -1,0 +1,1 @@
+TODO: place description of all JS functions available to widget developer via `appsngen.` API
