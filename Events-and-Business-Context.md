@@ -71,4 +71,72 @@ Widget developers are free to define their own event types and names, but if the
 | SINGLE_INSTRUMENT    | `{type : <symbology>, value : <symbol>}`                          |  
 | MULTIPLE_INSTRUMENTS | `{type : <symbology>, value : [<symbol1>, <symbo2>, <symbol3>]}`  |   
 | INDEX_SELECTED       | `{ric:<ric>, symbol:<symbol>, name: <name>, country: <country>}`  |   
-| MARKET_CHANGE        | `{market : <market>}`                                             |   
+| MARKET_CHANGE        | `{market : <market>}`                                             |
+
+### Events metadata
+A container web site that contains widgets has possibility to get information about events which the widgets publish or subscribe to. Method `appsngen.events.metadata.get` returns metadata like this:
+```javascript
+{
+"fund_ranking" : {
+  "topics" : {
+    "SINGLE_INSTRUMENT" : { "subscribe" : true }
+  }
+},
+  "market_stats" : {
+    "topics" : {
+      "NEWS" : { "publish" : true} ,
+      "SINGLE_INSTRUMENT" : { "publish" : true },
+      "MARKET_CHANGE" : { "subscribe" : true }
+    }
+  }
+}
+```
+
+You also can specify the widget id `appsngen.events.metadata.get(‘market_stats’)`:
+```javascript
+"market_stats" : {
+  "topics" : {
+    "NEWS" : { "publish" : true} ,
+    "SINGLE_INSTRUMENT" : { "publish" : true },
+    "MARKET_CHANGE" : { "subscribe" : true }
+  }
+}
+```
+
+Notice that metadata can be available only after an widget is loaded. So if you want to be sure that metadata is ready you have to handle `appsngen.events.metadata.ready` event:
+```javascript
+appsngen.events.metadata.ready(function (widgetId, metadata) {
+  // Handle metadata for widgetId.
+});
+```
+
+### Business Context
+You have access to the last event for each channel via `appsngen.events.getContext()` method. An example of the returned value:
+```javascript
+[{ channel: "MARKET_CHANGE", data : 0 },
+  { channel: "SINGLE_INSTRUMENT", data: { "type" : "RIC", "value" : "600419.SS" }}]
+```
+
+In this array events are ordered in a way that latest events are stored at the beginning of the array. Note: event context by `appsngen.events.getContext()` method is accessible only in the container part of the API.
+
+Widgets have ability to obtain current business context at the `appsngen.ready(handler)` handler. An array containing business context is passed to the handler. It there is no events an empty array will be passed. Example:
+```javascript
+appsngen.ready(function (eventContext) {
+    // here widget flow starts
+    var i, event;
+ 
+    for (i = 0; i < eventContext.length; i++) {
+        event = eventContext[i];
+        switch (event.channel) {
+            case 'SINGLE_INSTRUMENT':
+                // process SINGLE_INSTRUMENT event by accessing event.data property
+                break;
+            case 'NEWS':
+                // process NEWS event by accessing event.data property
+                break;
+            default:
+                break;
+        }
+    }
+});
+```
