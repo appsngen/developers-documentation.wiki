@@ -1,3 +1,4 @@
+### Widget preferences
 Each widget may have a set of preferences that are specific to that particular widget. Some attributes contained within the preferences are required, such as title by which widget will be known.
 
 Some widgets need to give clients a way of configuring them. For example, a charting widget might require a client to select the default date range or interval which should be used at the start, or a symbology which client uses to specify instruments. The user preferences ( `<UserPref>` ) section in the XML file describes the widget preferences and default parameters. Preferences defined here will override Global Preferences with the same names.
