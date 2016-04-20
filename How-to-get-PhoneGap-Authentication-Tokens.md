@@ -6,4 +6,4 @@ To get PhoneGap Authentication Token you should have an account on [Build PhoneG
 
 3. Go to "Client Applications" tab: ![Step 2](https://raw.githubusercontent.com/appsngen/developers-documentation/master/images/PhoneGapAuthToken/step2.png)
 
-4.[_optional_] If Authentication Tokens empty press "Reset" button to get token.
+4. Copy authentication token, if Authentication Tokens empty press "Reset" button to get token.
