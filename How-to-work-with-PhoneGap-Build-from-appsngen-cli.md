@@ -14,7 +14,7 @@ optionally you can pass `--key_ios <keyId>`, `--key_android <keyId>` to sign the
 
 To get information about available keys use 
 
->`appsngen widget remote keys`.
+>`appsngen widget remote keys`
 
 ### Build
 
