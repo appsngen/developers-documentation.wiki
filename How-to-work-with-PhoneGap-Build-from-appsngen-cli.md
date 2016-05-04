@@ -8,8 +8,9 @@ To get PhoneGap authentification token follow this [instruction](https://github.
 
 To create PhoneGap Build application use 
 
->`appsngen widget remote register`
+>`appsngen widget remote register [name]`
 
+where `[name]` optional parametr to work with widget by name, 
 optionally you can pass `--key-ios <keyId>`, `--key-android <keyId>` to sign the application with specified key.
 
 To get information about available keys use 
@@ -20,8 +21,9 @@ To get information about available keys use
 
 To build existing application use 
 
->`appsngen widget remote build` 
+>`appsngen widget remote build [name]` 
 
+where `[name]` optional parametr to work with widget by name, 
 to skip uploading step use `--noupload`,
 to run build for specific platform use `--platform <platform>`
 
@@ -29,4 +31,6 @@ to run build for specific platform use `--platform <platform>`
 
 To download application for specified platform use
 
-> `appsnegn widget remote download <platform>`
+> `appsnegn widget remote download [name] <platform>`
+
+where `[name]` optional parametr to work with widget by name, 
