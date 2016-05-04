@@ -10,7 +10,7 @@ To create PhoneGap Build application use
 
 >`appsngen widget remote register`
 
-optionally you can pass `--key_ios <keyId>`, `--key_android <keyId>` to sign the application with specified key.
+optionally you can pass `--key-ios <keyId>`, `--key-android <keyId>` to sign the application with specified key.
 
 To get information about available keys use 
 
