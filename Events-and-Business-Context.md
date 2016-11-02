@@ -50,8 +50,10 @@ var data = {
 };
 var channel = "SINGLE_INSTRUMENT";
 appsngen.events.publish(channel, data);
-In order to subscribe to event
+```
 
+In order to subscribe to event
+```javascript
 var channel = "SINGLE_INSTRUMENT";
 appsngen.events.subscribe(channel, function(channel, data, senderId) {
   //place event handler text here
