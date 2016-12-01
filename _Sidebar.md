@@ -12,6 +12,6 @@
 
 **Widget development based on web-components**
 
-* [[Getting started with web-components|Getting-started-web-components-guide]]
+* [[Getting started with web-components|Getting-started-with-web-components]]
 * [[Datasources usage guide|Datasources-usage-guide]]
 * [[Components usage guide|Components-usage-guide]]
